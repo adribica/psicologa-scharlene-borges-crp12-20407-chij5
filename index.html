@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clínica Ser Você - Dra. Scharlene</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#574500",
+                      "tertiary-container": "#cba72f",
+                      "on-secondary-fixed-variant": "#40484a",
+                      "on-primary-fixed": "#081c36",
+                      "on-primary": "#ffffff",
+                      "primary-container": "#0a1d37",
+                      "on-secondary-container": "#5c6466",
+                      "primary": "#00030a",
+                      "on-tertiary-fixed": "#241a00",
+                      "inverse-primary": "#b6c7e9",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#191c1d",
+                      "on-secondary": "#ffffff",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface-bright": "#f8f9fa",
+                      "inverse-surface": "#2e3132",
+                      "secondary-container": "#d9e1e3",
+                      "primary-fixed": "#d6e3ff",
+                      "secondary-fixed-dim": "#c0c8ca",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container-high": "#e7e8e9",
+                      "on-tertiary": "#ffffff",
+                      "background": "#f8f9fa",
+                      "surface-container": "#edeeef",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-primary-container": "#7586a5",
+                      "on-primary-fixed-variant": "#364763",
+                      "primary-fixed-dim": "#b6c7e9",
+                      "surface-tint": "#4e5f7c",
+                      "outline-variant": "#c5c6ce",
+                      "surface": "#f8f9fa",
+                      "tertiary": "#735c00",
+                      "tertiary-fixed": "#ffe088",
+                      "on-tertiary-container": "#4e3d00",
+                      "error-container": "#ffdad6",
+                      "secondary": "#586062",
+                      "surface-dim": "#d9dadb",
+                      "on-surface-variant": "#44474d",
+                      "on-secondary-fixed": "#151d1f",
+                      "on-background": "#191c1d",
+                      "outline": "#75777e",
+                      "tertiary-fixed-dim": "#e9c349",
+                      "secondary-fixed": "#dce4e6",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "container-max": "1200px",
+                      "unit": "8px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "display-lg-mobile": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-md": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Motion and Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        
+        @keyframes soft-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4); }
+            50% { box-shadow: 0 0 0 8px rgba(255, 255, 255, 0); }
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .motion-safe\:animate-float {
+                animation: float 4s ease-in-out infinite;
+            }
+            .motion-safe\:animate-soft-pulse {
+                animation: soft-pulse 2.5s infinite;
+            }
+            
+            .scroll-fade-up {
+                opacity: 0;
+                transform: translateY(30px);
+                transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+            
+            .scroll-fade-up.is-visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased flex flex-col min-h-screen">
+<!-- TopAppBar (Web) / Hidden on Mobile -->
+<header class="hidden md:flex fixed top-0 left-0 w-full z-50 justify-between items-center px-6 py-4 bg-surface/80 backdrop-blur-lg border-b border-transparent transition-all duration-300" id="header-web">
+<div class="flex items-center gap-4 motion-safe:animate-float">
+<img alt="Logo Ser Você" class="h-12 w-auto object-contain transition-all duration-300" id="logo-web" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS29-Hx5aY0PSWHx-FGJ_6MuCZ_ffRaRafkHIKpHPSagSPfSUCyCrY21fxkDtR0Y3fqO-HkCGetjKqOn4v2IiPZNlVYo1h0lU-tfIjYzdttIrugMAe3AeWyvdnXZJRcLSclS91fhnOiwgLI4xaWBxVbEjd_KqB2AZXTpkyiJ0jybAhfZVNwqzONsslbALV6joYahXp6Qsk46FfTiquyJOXxFxp5hUGF0KNJOStvNwn0nAZBUXGSeDTdiVZS4dEgOaPsnYgJuLCycHj"/>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-primary font-bold font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Início</a>
+<a class="text-secondary font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Sobre a Dra.</a>
+<a class="text-secondary font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Serviços</a>
+<a class="text-secondary font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Blog</a>
+<a class="text-secondary font-label-md text-label-md hover:text-primary transition-colors duration-200" href="#">Contato</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary-container text-on-primary px-6 py-3 rounded-full font-label-md text-label-md hover:bg-primary-container/90 hover:scale-105 active:scale-95 transition-all duration-200 motion-safe:animate-soft-pulse">Agendar Consulta</button>
+</div>
+</header>
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 py-3 bg-surface/80 backdrop-blur-lg border-b border-surface-variant transition-all duration-300" id="header-mobile">
+<button class="text-on-surface hover:scale-105 active:scale-95 transition-transform" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="motion-safe:animate-float">
+<img alt="Logo Ser Você" class="h-8 w-auto object-contain transition-all duration-300" id="logo-mobile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS29-Hx5aY0PSWHx-FGJ_6MuCZ_ffRaRafkHIKpHPSagSPfSUCyCrY21fxkDtR0Y3fqO-HkCGetjKqOn4v2IiPZNlVYo1h0lU-tfIjYzdttIrugMAe3AeWyvdnXZJRcLSclS91fhnOiwgLI4xaWBxVbEjd_KqB2AZXTpkyiJ0jybAhfZVNwqzONsslbALV6joYahXp6Qsk46FfTiquyJOXxFxp5hUGF0KNJOStvNwn0nAZBUXGSeDTdiVZS4dEgOaPsnYgJuLCycHj"/>
+</div>
+<button class="text-on-surface hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+</header>
+<!-- NavigationDrawer (Mobile) -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col p-6 h-full w-80 rounded-r-xl bg-surface border-r border-outline-variant/30 shadow-2xl transform -translate-x-full transition-transform duration-300 md:hidden" id="mobile-drawer">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary-container overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary">person</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Dra. Scharlene</h3>
+<p class="font-body-md text-body-md text-secondary text-sm">CRP 00/00000</p>
+</div>
+</div>
+<button class="text-on-surface hover:rotate-90 transition-transform duration-200" id="close-drawer-btn">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 bg-secondary-container text-on-secondary-container rounded-full px-6 py-3 font-label-md text-label-md active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+                Início
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 font-label-md text-label-md hover:bg-surface-container-high rounded-full transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+                Sobre a Dra.
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 font-label-md text-label-md hover:bg-surface-container-high rounded-full transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+                Serviços
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 font-label-md text-label-md hover:bg-surface-container-high rounded-full transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="article">article</span>
+                Blog
+            </a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 font-label-md text-label-md hover:bg-surface-container-high rounded-full transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+                Contato
+            </a>
+</nav>
+</aside>
+<!-- Overlay for mobile drawer -->
+<div class="fixed inset-0 bg-primary/50 z-[55] hidden opacity-0 transition-opacity duration-300 md:hidden backdrop-blur-sm" id="drawer-overlay"></div>
+<main class="flex-grow pt-20 md:pt-24">
+<!-- Hero Section -->
+<section class="relative bg-primary-container text-on-primary overflow-hidden min-h-[80vh] flex items-center">
+<!-- Decorative Background Elements -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<path d="M0,50 Q25,25 50,50 T100,50" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<path d="M0,70 Q25,45 50,70 T100,70" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</svg>
+</div>
+<div class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10 py-16 scroll-fade-up">
+<div class="flex flex-col gap-8 order-2 md:order-1">
+<span class="uppercase tracking-widest font-label-md text-label-md text-inverse-primary border border-inverse-primary/30 rounded-full px-4 py-1 self-start">Apresentação</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary">
+                        Ser Você: Sua jornada de autoconhecimento começa aqui
+                    </h1>
+<p class="font-body-lg text-body-lg text-inverse-primary max-w-lg">
+                        Psicologia Integrada para uma vida mais equilibrada e plena. Descubra ferramentas para lidar com seus desafios e alcançar seu verdadeiro potencial em um ambiente seguro e acolhedor.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-on-primary text-primary-container px-8 py-4 rounded-full font-label-md text-label-md hover:bg-surface-bright hover:scale-105 active:scale-95 transition-all duration-200 shadow-sm motion-safe:animate-soft-pulse">
+                            Agendar Consulta
+                        </button>
+<button class="bg-transparent border border-on-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-on-primary/10 hover:scale-105 active:scale-95 transition-all duration-200">
+                            Conheça a Dra. Scharlene
+                        </button>
+</div>
+</div>
+<div class="order-1 md:order-2 relative flex justify-center w-full">
+<div class="relative w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl transition-transform duration-500 hover:scale-[1.02]">
+<img alt="Dra. Scharlene, Psicóloga" class="w-full h-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOtqfE5tSchmt7-gjQsdb4M9bii3AdShTeqQQTaIE8Hr6Dy64_nbQT7wOgxpZ7yizjZ6oJrx89s37DhLlBNUMLPxKt-Bz0nonEmEu2pzpcun-BLSrttElKEVx7Pr3SuyqCQZHVpnm3766tM9zPmB9wgkSWYBKJ_8iCg-jnJke-sPte0tHhM2om-H20ttDexLSUytUF5W9qCW8ka6iEfAXn_irRyOuFWDEtfRlyZ7NpjszEEA7_OLu6yco1DUB3F_V4JvabwCcfQTBy"/>
+</div>
+<!-- Decorative Butterfly Icon -->
+<div class="absolute top-8 right-0 md:-right-8 text-inverse-primary opacity-50 motion-safe:animate-float">
+<span class="material-symbols-outlined text-6xl" data-icon="butterfly"></span>
+</div>
+</div>
+</div>
+</section>
+<!-- Intro/Values Section (Bento Grid Style) -->
+<section class="py-section-gap bg-surface w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop scroll-fade-up">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Por que escolher a Clínica Ser Você?</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">Um espaço dedicado ao seu bem-estar emocional, oferecendo um atendimento humanizado e baseado em evidências.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col gap-4">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-primary-container mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Acolhimento Genuíno</h3>
+<p class="font-body-md text-body-md text-secondary">Escuta ativa e sem julgamentos. Um ambiente seguro para você expressar seus sentimentos mais profundos com total confidencialidade.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col gap-4">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-primary-container mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="psychiatry">psychiatry</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Abordagem Integrada</h3>
+<p class="font-body-md text-body-md text-secondary">Técnicas terapêuticas modernas que consideram mente, corpo e contexto social para um tratamento completo e eficaz.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col gap-4">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-primary-container mb-2 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Foco em Resultados</h3>
+<p class="font-body-md text-body-md text-secondary">Metas claras estabelecidas em conjunto. Construímos estratégias práticas para você lidar com ansiedade, estresse e conflitos do dia a dia.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full flex flex-col items-center justify-center py-section-gap px-margin-mobile md:px-margin-desktop text-center gap-8 bg-primary text-on-primary rounded-t-none scroll-fade-up">
+<h2 class="font-display-lg text-headline-md text-on-primary motion-safe:animate-float">Ser Você</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-md text-label-md text-on-primary/70 hover:text-on-primary hover:scale-105 transition-all duration-200 focus:ring-2 focus:ring-tertiary-fixed rounded px-2 py-1" href="#">Privacidade</a>
+<a class="font-label-md text-label-md text-on-primary/70 hover:text-on-primary hover:scale-105 transition-all duration-200 focus:ring-2 focus:ring-tertiary-fixed rounded px-2 py-1" href="#">Termos de Uso</a>
+<a class="font-label-md text-label-md text-on-primary/70 hover:text-on-primary hover:scale-105 transition-all duration-200 focus:ring-2 focus:ring-tertiary-fixed rounded px-2 py-1" href="#">Agendamentos</a>
+</div>
+<p class="font-body-md text-body-md text-on-primary/60 mt-4">© 2024 Clínica Ser Você - Dra. Scharlene. Todos os direitos reservados.</p>
+</footer>
+<script>
+        // Mobile Drawer Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeDrawerBtn = document.getElementById('close-drawer-btn');
+        const drawer = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('drawer-overlay');
+
+        function toggleDrawer() {
+            const isClosed = drawer.classList.contains('-translate-x-full');
+            if (isClosed) {
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+                // Small delay to allow display block to apply before opacity transition
+                setTimeout(() => {
+                    overlay.classList.remove('opacity-0');
+                    overlay.classList.add('opacity-100');
+                }, 10);
+            } else {
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.remove('opacity-100');
+                overlay.classList.add('opacity-0');
+                setTimeout(() => {
+                    overlay.classList.add('hidden');
+                }, 300); // match transition duration
+            }
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleDrawer);
+        closeDrawerBtn.addEventListener('click', toggleDrawer);
+        overlay.addEventListener('click', toggleDrawer);
+
+        // Header Scroll Effect
+        const headerWeb = document.getElementById('header-web');
+        const logoWeb = document.getElementById('logo-web');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                headerWeb?.classList.add('py-2', 'bg-surface/95', 'shadow-sm', 'border-outline-variant/20');
+                headerWeb?.classList.remove('py-4', 'bg-surface/80', 'border-transparent');
+                logoWeb?.classList.add('h-10');
+                logoWeb?.classList.remove('h-12');
+            } else {
+                headerWeb?.classList.add('py-4', 'bg-surface/80', 'border-transparent');
+                headerWeb?.classList.remove('py-2', 'bg-surface/95', 'shadow-sm', 'border-outline-variant/20');
+                logoWeb?.classList.add('h-12');
+                logoWeb?.classList.remove('h-10');
+            }
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with scroll-fade-up class
+        document.addEventListener('DOMContentLoaded', () => {
+            const fadeUpElements = document.querySelectorAll('.scroll-fade-up');
+            // If user prefers reduced motion, make them visible immediately
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            
+            fadeUpElements.forEach(el => {
+                if (prefersReducedMotion) {
+                    el.classList.add('is-visible');
+                } else {
+                    observer.observe(el);
+                }
+            });
+        });
+    </script>
+</body></html>
